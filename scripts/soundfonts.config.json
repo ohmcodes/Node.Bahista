@@ -1,0 +1,17 @@
+{
+  "_note": "Only freely redistributable banks. Each is downloaded locally by scripts/fetch-soundfonts.js (never hot-linked from the app). GeneralUser GS has 128 General MIDI instruments; Bahista plays program 33 (fingered bass) by default and 32/34/35/38 (upright, pick, fretless, synth bass) for the other bass sounds. big=true entries need --all.",
+  "banks": [
+    {
+      "id": "generaluser-gs",
+      "name": "GeneralUser GS (128 General MIDI instruments, incl. 8 basses)",
+      "kind": "gm",
+      "program": 33,
+      "url": "https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2",
+      "license": "GeneralUser GS License v2.0 (free use and redistribution)",
+      "attribution": "S. Christian Collins",
+      "source": "https://schristiancollins.com/generaluser.php",
+      "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+      "bytes": 32319396
+    }
+  ]
+}
